@@ -43,7 +43,10 @@ COMMA_SEPARATED_INPUT_PARAM = [
     'countries',
     'services',
     'products',
-    'issue_name_identifier'
+    'issue_name_identifier',
+    'exploitation_status',
+    'threat_intel_signals',
+    'exploit_availability_signals'
 ]
 
 ASSET_TYPE_MAPPING = {

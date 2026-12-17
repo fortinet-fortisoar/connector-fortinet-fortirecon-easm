@@ -20,6 +20,10 @@ def get_issues_discovered(config, params):
     if status:
         params["status"] = STATUS_MAPPING.get(status)
 
+    waf_status = params.get("waf_status")
+    if waf_status:
+        params["waf_status"] = str(waf_status).lower()
+
     sev_params = ["severity", "nvd_severity", "recon_severity"]
     for sev in sev_params:
         _map_severity_value(params, sev)
