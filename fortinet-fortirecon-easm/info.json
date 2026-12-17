@@ -337,6 +337,10 @@
             "user_name": "",
             "issue_name_identifier": "",
             "bucket_id": "",
+            "waf_status": "",
+            "exploitation_status": "",
+            "threat_intel_signals": "",
+            "exploit_availability_signals": "",
             "created_ts": "",
             "modified_ts": "",
             "os": "",
@@ -413,6 +417,53 @@
             "Medium",
             "Low"
           ]
+        },
+        {
+          "name": "waf_status",
+          "title": "WAF Status",
+          "type": "select",
+          "editable": true,
+          "visible": true,
+          "required": false,
+          "tooltip": "Select whether to filter the discovered issues based on whether the asset is protected by a WAF.",
+          "description": "(Optional) Select whether to filter the discovered issues based on whether the asset is protected by a WAF. You can choose from the following options: True: Select this option to fetch issues for assets protected by a WAF. False: Select this option to fetch issues for assets not protected by a WAF.",
+          "options": [
+            "True",
+            "False"
+          ]
+        },
+        {
+          "name": "exploitation_status",
+          "title": "Exploitation Status",
+          "type": "text",
+          "editable": true,
+          "visible": true,
+          "required": false,
+          "placeholder": "For example: exploited,not_attempted",
+          "tooltip": "Specify the exploitation status to filter the discovered issues. Specify the values as comma-separated values to get all those results that match any of the specified statuses. Accepted values are: exploited, not_exploitable, not_attempted, and no_exploit_available.",
+          "description": "(Optional) Specify the exploitation status to filter the discovered issues. Specify the values as comma-separated values to get all those results that match any of the specified statuses. The accepted values are: exploited, not_exploitable, not_attempted, and no_exploit_available. For example: exploited,not_attempted"
+        },
+        {
+          "name": "threat_intel_signals",
+          "title": "Threat Intel Signals",
+          "type": "text",
+          "editable": true,
+          "visible": true,
+          "required": false,
+          "placeholder": "For example: kev",
+          "tooltip": "Specify the threat intelligence signals to filter the discovered issues. Specify the values as comma-separated values to get all those results that match any of the specified signals.",
+          "description": "(Optional) Specify the threat intelligence signals to filter the discovered issues. Specify the values as comma-separated values to get all those results that match any of the specified signals. For example: kev"
+        },
+        {
+          "name": "exploit_availability_signals",
+          "title": "Exploit Availability Signals",
+          "type": "text",
+          "editable": true,
+          "visible": true,
+          "required": false,
+          "placeholder": "For example: public_exploit",
+          "tooltip": "Specify the exploit availability signals to filter the discovered issues. Specify the values as comma-separated values to get all those results that match any of the specified signals.",
+          "description": "(Optional) Specify the exploit availability signals to filter the discovered issues. Specify the values as comma-separated values to get all those results that match any of the specified signals. For example: public_exploit"
         },
         {
           "name": "countries",
@@ -655,6 +706,10 @@
         "user_name": "",
         "issue_name_identifier": "",
         "bucket_id": "",
+        "waf_status": "",
+        "exploitation_status": "",
+        "threat_intel_signals": "",
+        "exploit_availability_signals": "",
         "created_ts": "",
         "modified_ts": ""
       },
